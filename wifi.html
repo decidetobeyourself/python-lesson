@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>시험실 주변 상시 와이파이 기준목록 안내문</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1500px; font-family:'Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:#eef1f5; }
+  .sheet { width:1500px; background:#fff; }
+
+  .notice { padding:20px 40px 14px; font-size:16.5px; line-height:1.55; }
+  .notice .blk { color:#111; font-weight:700; }
+  .notice .blu { color:#0a4fb0; font-weight:700; text-decoration:underline; }
+
+  .header { background:#12294a; padding:26px 40px 22px; display:flex; align-items:center; gap:22px; border-bottom:6px solid #f5822a; }
+  .badge { background:#f5822a; color:#fff; font-weight:800; font-size:15px; letter-spacing:1px; padding:8px 16px; border-radius:999px; white-space:nowrap; }
+  .header h1 { color:#fff; font-size:28px; font-weight:800; letter-spacing:-0.5px; }
+
+  .body-wrap { padding:24px 40px 26px; }
+  .lead { font-size:15.5px; color:#333; line-height:1.6; margin-bottom:18px; }
+  .lead b { color:#c2410c; }
+
+  table { width:100%; border-collapse:collapse; margin-bottom:8px; }
+  th { background:#12294a; color:#fff; font-size:14.5px; padding:9px 10px; text-align:left; }
+  td { font-size:14px; padding:8px 10px; border-bottom:1px solid #e3e7ee; vertical-align:top; line-height:1.5; }
+  td.mono { font-family:Menlo,Consolas,monospace; font-size:12.5px; color:#444; white-space:nowrap; }
+  .cat { font-weight:800; font-size:16.5px; color:#12294a; margin:20px 0 8px; display:flex; align-items:center; gap:8px; }
+  .cat .pill { font-size:12px; font-weight:800; color:#fff; border-radius:999px; padding:3px 11px; white-space:nowrap; }
+  .ok .pill { background:#1e8e4e; } .dev .pill { background:#0a84ff; } .chk .pill { background:#f5822a; } .warn .pill { background:#c2410c; }
+  .ok td:first-child { border-left:5px solid #1e8e4e; } .dev td:first-child { border-left:5px solid #0a84ff; }
+  .chk td:first-child { border-left:5px solid #f5822a; } .warn td:first-child { border-left:5px solid #c2410c; }
+  tr:nth-child(even) td { background:#f7f9fc; }
+
+  .rssi-legend { display:flex; gap:14px; align-items:center; background:#f4f6fa; border-left:6px solid #f5822a; border-radius:8px; padding:14px 18px; margin:18px 0 6px; flex-wrap:wrap; }
+  .rssi-legend .t { font-weight:800; color:#12294a; font-size:15px; }
+  .r-cell { font-size:13px; font-weight:700; border-radius:5px; padding:4px 11px; }
+
+  .flow { display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:15.5px; font-weight:700; color:#12294a; margin-top:20px; background:#f4f6fa; border-left:6px solid #f5822a; border-radius:8px; padding:14px 18px; }
+  .flow .sep { color:#f5822a; font-weight:800; }
+  .flow .tag { background:#12294a; color:#fff; border-radius:5px; font-size:13px; padding:2.5px 9px; }
+
+  .footer-line { text-align:center; font-size:12.5px; color:#8a93a3; padding:16px 40px 20px; line-height:1.6; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="notice">
+    <span class="blk">※ 본 목록은 서천고등학교 시험실·복도에서 AirPort Utility(아이폰)로 상시 스캔되는 와이파이 기준 목록입니다.</span><br>
+    <span class="blk">감독관은 시험 시작 전 아래 목록을 캡처(기준 목록)해 두고, 시험 중 </span><span class="blu">새로 나타나는 SSID만 확인·캡처</span><span class="blk">하시면 됩니다.</span>
+  </div>
+
+  <div class="header">
+    <div class="badge">REFERENCE</div>
+    <h1>시험 감독용 상시 와이파이 기준목록 안내 — 서천고등학교 (2026. 11. 기준)</h1>
+  </div>
+
+  <div class="body-wrap">
+    <div class="lead">
+      아래 ①·②·⑤로 분류된 와이파이는 <b>시험 감독 시 무시(정상)해도 되는 신호</b>입니다. 개인 이름·닉네임 형태의 와이파이는
+      <b>학교 옆 아파트 단지의 가정용 공유기</b>로, 학교에서 아주 멀리(-80dBm 이하) 잡히는 것이므로 부정행위와 무관합니다.
+      반면 <b>③ 「DIRECT-」로 시작하는 신호는 학생 배포 스마트기기(T7)일 수도, 프린터일 수도 있으므로 주의깊게 구분·확인</b>해야 합니다.
+      판단 기준은 <b>「기준 목록에 없던 SSID가 시험 중 새로 생기는가」</b>와 <b>「그 신호가 가까운가(RSSI가 0에 가까운가)」</b> 두 가지입니다.
+    </div>
+
+    <!-- ① -->
+    <div class="cat ok"><span class="pill">① 학교 정식 AP — 정상</span>G14- · G076_ 로 시작하는 모든 와이파이</div>
+    <table>
+      <tr><th>SSID</th><th>정체</th><th>특징</th></tr>
+      <tr><td><b>G14-076</b> / <b>G14-076_2.4G</b> / <b>G14-076_IoT</b></td><td>교실(076호) 학교 UTP AP</td><td>2.4G/5G/IoT 3개 SSID + 채널별 가상 인터페이스로 <b>BSSID(MAC)가 여러 개씩 잡히는 게 정상</b> (24:E4:CE…, 98:77:E7…, 0A:29:D5… 등)</td></tr>
+      <tr><td><b>G076_IoT_2.4G</b></td><td>학교 IoT 전용 AP</td><td>채널 1·3·5·6·8 등 여러 개로 표시되어도 하나의 AP 시스템</td></tr>
+    </table>
+
+    <!-- ② -->
+    <div class="cat dev"><span class="pill">② 학교 설비 — 정상</span>에어컨 · 미러링 기기</div>
+    <table>
+      <tr><th>SSID</th><th>정체</th><th>특징</th></tr>
+      <tr><td class="mono">[LG_CeilingCassette A/C]b073 · c845 · f77d · 0ee7 …</td><td><b>LG 천장카세트 에어컨</b> 무선제어 모듈 (MAC 접두 CA:DD:6A = LG전자)</td><td>호실마다 하나씩 있어 <b>목록이 여러 개인 게 정상</b>. 전원을 끌 수 없고 항상 신호가 약함(-76~-88)</td></tr>
+      <tr><td class="mono">castpro D37E / 넥시(Nexi) 계열</td><td>교실 <b>미러링 기기</b></td><td>전원이 켜진 교실에서만 잡힘. 교무실·교실 옆에서 추가로 잡힐 수 있음</td></tr>
+    </table>
+
+    <!-- ③ 주의 -->
+    <div class="cat warn"><span class="pill">③ 주의 — 꼼꼼히 확인</span>DIRECT- 로 시작하는 신호 (T7 의심 or 프린터 구분)</div>
+    <table>
+      <tr><th>SSID</th><th>정체 — 두 가지 가능성</th><th>감독 시 확인 사항</th></tr>
+      <tr><td class="mono"><b>DIRECT-</b>로 시작하는 모든 와이파이<br><span style="font-size:12.5px;color:#777;">예: DIRECT-ws-Galaxy Tab S7 FE</span></td><td>기기 간 <b>Wi-Fi Direct</b> 직접 연결 신호. 두 경우가 있습니다:<br>
+        ① <b>학생 배포 스마트기기(T7)</b> → <b>의심 대상</b><br>
+        ② <b>프린터·복합기</b>(DIRECT-xx-HP… 등) → 정상. 프린터는 전원이 켜져 있으면 항상 잡힘</td><td>SSID에 <b>T7 또는 Galaxy 등 휴대기기 이름이 보이면 의심</b> — 캡처 후 해당 기기 사용 여부 확인. 프린터형(SSD에 프린터 제조사·모델명 표시)은 무시 가능하나, <b>판단이 애매하면 무조건 캡처해 두고 시험 종료 후 확인</b></td></tr>
+    </table>
+
+    <!-- ④ -->
+    <div class="cat chk"><span class="pill">④ 등록 여부 확인 필요</span>정보부 담당 선생님께 사전 확인</div>
+    <table>
+      <tr><th>SSID</th><th>정체(추정)</th><th>특징</th></tr>
+      <tr><td class="mono">TP-Link_D396</td><td>TP-Link <b>개인용 공유기</b></td><td>학교에서 설치·등록한 장비인지 확인 필요. 신호가 매우 멀리(-92) 잡혔으나 시험실 근처에서 강하게 잡히면 반드시 확인</td></tr>
+      <tr><td class="mono">ST2-NCT40W2301110016</td><td>기기 일련번호형 AP (LG 계열 설비 추정: 프로젝터·디스플레이·공조기류)</td><td>잡히는 위치가 고정이면 설비일 가능성. 실물·등록 여부 확인 권장</td></tr>
+    </table>
+
+    <!-- ⑤ -->
+    <div class="cat ok"><span class="pill">⑤ 주변 아파트 가정용 — 정상 (무시)</span>학교 밖에서 새어 들어오는 신호</div>
+    <table>
+      <tr><th>SSID 형태</th><th>정체</th><th>특징</th></tr>
+      <tr><td>개인 이름·닉네임 등 가정에서 임의로 지은 이름</td><td><b>학교 주변 아파트 단지 가정용 공유기</b></td><td>가정용 와이파이 이름이라 학교 장비명과 무관. 스캔 위치에 따라 <b>-80dBm 이하로 아주 멀게</b> 잡히는 것이 특징. 시험실·복도 안에서 <b>-50~-70dBm으로 강하게</b> 새로 잡히는 경우만 의심하면 됨</td></tr>
+    </table>
+
+    <div class="rssi-legend">
+      <span class="t">📡 신호강도(RSSI) 판독법 — 음수 값, 0에 가까울수록 가까움</span>
+      <span class="r-cell" style="background:#fde8dd;color:#c2410c;">-40 ~ -55 : 바로 옆·같은 방 (주의)</span>
+      <span class="r-cell" style="background:#fff4e3;color:#9a6b00;">-60 ~ -75 : 같은 층 근처 (확인)</span>
+      <span class="r-cell" style="background:#eef1f5;color:#555;">-80 이하 : 멀리 있음 (무시)</span>
+    </div>
+
+    <!-- ⑥ 한계 -->
+    <div class="cat warn"><span class="pill">⑥ 와이파이 스캔의 한계 — 시험 전 착용 확인 필수</span>블루투스 이어폰 · 스마트워치 · 블루투스 테더링</div>
+    <table>
+      <tr><th>AI 컨닝 경로</th><th>방식</th><th>와이파이 스캔 감지</th><th>대응</th></tr>
+      <tr><td>블루투스 이어폰 (에어팟·버즈 등)</td><td>폰↔이어폰 <b>순수 블루투스</b> 연결</td><td style="color:#c2410c;font-weight:800;">❌ 안 잡힘</td><td rowspan="3" style="background:#fff4ec;"><b>시험 전 착용 확인·제출이 유일한 대책</b><br><br>① 스마트워치·이어폰 <b>착용 금지 · 제출</b> (LTE 워치는 단독 인터넷 가능 — 최우선 회수)<br>② 휴대폰 <b>전원 OFF 후 사물함 보관</b> (전원이 꺼지면 핫스팟·블루투스 테더링 모두 불가)<br>③ 보조 확인: BLE 스캐너 앱(LightBlue 등)으로 주변 블루투스 기기명 점검 — 단, 연결 완료된 기기는 안 보일 수 있음</td></tr>
+      <tr><td>스마트워치</td><td><b>와이파이가 켜진 상태</b>(Wi-Fi Direct·테더링·AP 연결) → <b>잡힐 수 있음</b> — 안드로이드 애널라이저 실측 확인. 단 <b>블루투스로만 폰에 붙어 있거나 LTE 단독 통신이면 ❌ 안 잡힘</b></td><td style="font-weight:800;">⚠️ <b>왔다갔다</b><br><span style="font-size:12px;color:#555;">와치의 와이파이 신호가 잡히면 그 SSID는 아이폰 AirPort Utility에도 동일하게 나타남</span></td></tr>
+      <tr><td>블루투스 테더링 (폰↔폰 인터넷 공유)</td><td>핫스팟의 블루투스 공유 모드 (Wi-Fi를 안 켬)</td><td style="color:#c2410c;font-weight:800;">❌ 안 잡힘</td></tr>
+    </table>
+    <div class="lead" style="margin-top:10px;">※ 정리: <b>잡히는가의 기준은 기기 종류가 아니라 "와이파이 전파를 뿌리는가"입니다.</b> 와이파이(핫스팟·와치 와이파이)로 나가는 컨닝은 스캔으로 잡히지만, <b>순수 블루투스(이어폰·블투 테더링)와 LTE 셀룰러는 스캔에 잡히지 않습니다.</b> 따라서 스캔(감독관)과 <b>시험 전 착용 확인·기기 제출(부감독관·담임)</b>이 반드시 함께 이루어져야 합니다.</div>
+
+    <div class="flow">
+      <span class="tag">시험 전</span> 시험실·복도 스캔 1회 → 캡처(기준 목록) + 워치·이어폰 착용 확인·제출
+      <span class="sep">➜</span>
+      <span class="tag">시험 중</span> 재스캔 → 기준 목록에 없던 새 SSID만 확인·캡처
+      <span class="sep">➜</span>
+      <span class="tag">시험 종료</span> 시험실 출입 차단 후 전자기기 등 점검
+    </div>
+  </div>
+
+  <div class="footer-line">
+    ※ SSID·MAC·채널·RSSI 값은 스캔 시점·위치에 따라 달라질 수 있습니다. · 본 안내문은 시험 감독용이며 탐지 결과는 실물 기기 확인 후 규정에 따라 처리하십시오.<br>
+    · 전파 차단기(재머) 사용은 전파법 위반입니다. &nbsp;— 서천고등학교 교무기획부 (2026. 11.)
+  </div>
+</div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
